@@ -12,4 +12,4 @@ By implementing **Deterministic LWW** via timestamp and hash tiebreaks, no matte
 **Tamper Evidence:** The prevHash chain ensures that the "Thoughts" are immutable and sequential.
 Conflict Resolution: The mock Date.now test in A9 proves that your rebuild logic is mathematically stable.
 **Auditability:** The proofs array translates internal kernel mechanics into a human-readable success report.
-With this suite, you aren't just testing a database; you are verifying the laws of physics for your semantic universe.
+With this suite, you aren't just testing a database; you are verifying the laws for your semantic universe.

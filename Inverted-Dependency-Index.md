@@ -14,7 +14,8 @@ Conflict Resolution: The mock Date.now test in A9 proves that your rebuild logic
 **Auditability:** The proofs array translates internal kernel mechanics into a human-readable success report.
 With this suite, you aren't just testing a database; you are verifying the laws for your semantic universe.
 
-`/// <reference types="node" />
+`
+/// <reference types="node" />
 import assert from "node:assert/strict";
 import ME from "this.me";
 
